@@ -1,0 +1,23 @@
+# === Qt Project Files ===
+*.pro.user
+*.pro.user.*
+*.pro.user~*
+*.pro.user.lock
+
+# === Build Artifacts ===
+build/
+*_build/
+*_build_*/
+tmp/
+temp/
+output/
+
+# === Compiled Binaries and Libraries ===
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.pdb
+*.dSYM
